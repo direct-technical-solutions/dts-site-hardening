@@ -15,7 +15,7 @@
         "composer/installers": "^2.0"
     },
     "require-dev": {
-        "dts/site-tools": "0.4.0"
+        "dts/site-tools": "0.7.0"
     },
     "config": {
         "allow-plugins": {
